@@ -324,17 +324,60 @@
   letter-spacing: -0.32px;
 }
 
+/* Tab Content */
+.tabHeader {
+  margin-bottom: 24px;
+}
+
+.tabTitle {
+  color: #545F71;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 36px;
+  letter-spacing: -0.56px;
+  margin: 0;
+}
+
+.tabSubtitle {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 20px;
+  letter-spacing: -0.28px;
+  margin: 4px 0 0 0;
+}
+
+.tabEmptyState {
+  padding: 48px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.emptyStateText {
+  color: #9BA5B7;
+  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: -0.36px;
+  margin: 0;
+}
+
 /* Responsive adjustments */
 @media (max-width: 1280px) {
   .mainContent {
     max-width: calc(100% - 337px - 25px);
   }
-  
+
   .tableContainer {
     width: 100%;
     max-width: 901px;
   }
-  
+
   .table {
     width: 100%;
   }
