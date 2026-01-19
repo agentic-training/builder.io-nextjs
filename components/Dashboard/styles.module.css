@@ -24,10 +24,12 @@
   display: flex;
   align-items: center;
   gap: 16px;
-  background: #FFF;
+  background: rgba(80, 227, 194, 1);
   padding: 10px 16px;
   border-radius: 8px;
   min-width: 266px;
+  font-family: Verdana, sans-serif;
+  color: #ffffff;
 }
 
 .sunIcon {
@@ -38,7 +40,7 @@
 
 .brandName {
   color: #545F71;
-  font-family: Inter, -apple-system, Roboto, Helvetica, sans-serif;
+  font-family: Arial, sans-serif;
   font-size: 24px;
   font-weight: 700;
   line-height: 36px;
@@ -254,7 +256,7 @@
 }
 
 .btnPrimary {
-  background: #545F71;
+  background: rgba(50, 114, 219, 1);
   color: #FFF;
 }
 
