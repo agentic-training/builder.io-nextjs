@@ -1,5 +1,5 @@
 "use client";
-import React from "react";
+import React, { useState } from "react";
 import styles from "./styles.module.css";
 
 interface TableRow {
@@ -13,11 +13,26 @@ interface DashboardProps {
   balance?: string;
 }
 
+type TabType = "dashboard" | "events" | "users";
+
 function Dashboard({ balance = "$ 1,893.44" }: DashboardProps) {
+  const [activeTab, setActiveTab] = useState<TabType>("dashboard");
+
   const tableData: TableRow[] = [
     { id: 1, name: "Darlene Robertson", dateOfBirth: "02/07/1971", jobTitle: "Dog Trainer" },
     { id: 2, name: "Ronald Richards", dateOfBirth: "28/03/1968", jobTitle: "Marketing Head" },
     { id: 3, name: "Jenone Bell", dateOfBirth: "12/08/1985", jobTitle: "President of Sales" },
+  ];
+
+  const usersData: TableRow[] = [
+    { id: 1, name: "Darlene Robertson", dateOfBirth: "02/07/1971", jobTitle: "Dog Trainer" },
+    { id: 2, name: "Ronald Richards", dateOfBirth: "28/03/1968", jobTitle: "Marketing Head" },
+    { id: 3, name: "Jenone Bell", dateOfBirth: "12/08/1985", jobTitle: "President of Sales" },
+    { id: 4, name: "Bessie Cooper", dateOfBirth: "15/11/1992", jobTitle: "Dental Hygienist" },
+    { id: 5, name: "Leslie Alexander", dateOfBirth: "22/04/1988", jobTitle: "Business Analyst" },
+    { id: 6, name: "Marvin McKinney", dateOfBirth: "30/09/1980", jobTitle: "Data Scientist" },
+    { id: 7, name: "Courtney Henry", dateOfBirth: "18/01/1995", jobTitle: "UI/UX Designer" },
+    { id: 8, name: "Wade Warren", dateOfBirth: "05/06/1987", jobTitle: "Product Manager" },
   ];
 
   return (
